@@ -1,0 +1,34 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+env/
+
+# Environment variables
+.env
+
+# VS Code settings
+.vscode/
+
+# macOS system files
+.DS_Store
+
+# Ignore local data and scratch files
+scratch_pdf_text.txt
+ML_Assignment_Customer_Churn (1).pdf
+WA_Fn-UseC_-Telco-Customer-Churn.csv.xls
+
+# Ignore data files that shouldn't be tracked
+*.xls
+*.xlsx
+*.csv
+!teleconnect-ml-assignment/data/raw/WA_Fn-UseC_-Telco-Customer-Churn.csv
