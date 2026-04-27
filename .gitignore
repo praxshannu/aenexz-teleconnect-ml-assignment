@@ -32,3 +32,38 @@ WA_Fn-UseC_-Telco-Customer-Churn.csv.xls
 *.xlsx
 *.csv
 !teleconnect-ml-assignment/data/raw/WA_Fn-UseC_-Telco-Customer-Churn.csv
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Data
+data/raw/*
+!data/raw/README.md
+data/processed/*
+!data/processed/README.md
+
+# Models
+models/*.pkl
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
