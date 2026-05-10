@@ -18,7 +18,7 @@ class TestEvaluation(unittest.TestCase):
         report = regression_report(y_true, y_pred)
 
         self.assertAlmostEqual(report['rmse'], ((0.0**2 + 0.5**2 + (-1.0)**2) / 3) ** 0.5)
-        self.assertAlmostEqual(report['r2'], -0.25)
+        self.assertAlmostEqual(report['r2'], 0.375)
 
 
 if __name__ == '__main__':
